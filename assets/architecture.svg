@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><style>text{font-family:Arial,sans-serif;fill:#e6edf6}.label{font-size:15px;letter-spacing:2px;fill:#91a8c4}.head{font-size:23px;font-weight:bold}.sub{font-size:16px;fill:#a9bdd3}.node{fill:#18283c;stroke:#405c79;stroke-width:1.5}.wire{fill:none;stroke:#6885a3;stroke-width:2}</style></defs>
+<rect width="1200" height="800" rx="18" fill="#0b111c"/>
+<text x="48" y="48" class="label">PAIOS / SYSTEM ARCHITECTURE</text><text x="48" y="86" font-size="30" font-weight="bold">One intelligence layer. Connected applications.</text>
+<g text-anchor="middle">
+<rect class="node" x="48" y="120" width="258" height="82" rx="10"/><text class="head" x="177" y="153">Core Web</text><text class="sub" x="177" y="180">Next.js · React</text>
+<rect class="node" x="330" y="120" width="258" height="82" rx="10"/><text class="head" x="459" y="153">Local</text><text class="sub" x="459" y="180">macOS · Tauri</text>
+<rect class="node" x="612" y="120" width="258" height="82" rx="10"/><text class="head" x="741" y="153">Fitness</text><text class="sub" x="741" y="180">iOS · SwiftUI · WidgetKit</text>
+<rect class="node" x="894" y="120" width="258" height="82" rx="10"/><text class="head" x="1023" y="153">Browser</text><text class="sub" x="1023" y="180">Chrome · Manifest V3</text>
+<path class="wire" d="M177 202V224H1023V202 M459 202V224 M741 202V224 M600 224V249"/>
+<rect x="48" y="249" width="1104" height="304" rx="12" fill="#101c2c" stroke="#405c79" stroke-width="1.5"/>
+<text class="label" x="600" y="278">PAIOS CORE · INTELLIGENCE AND ORCHESTRATION</text>
+<rect x="420" y="294" width="360" height="65" rx="8" fill="#254768" stroke="#638bb3"/><text class="head" x="600" y="320">Chief</text><text class="sub" x="600" y="343">Deterministic routing · Context assembly</text>
+<path class="wire" d="M600 359V376H237V390 M600 376V390 M600 376H963V390"/>
+<rect class="node" x="76" y="390" width="322" height="65" rx="8"/><text class="head" x="237" y="416">Health Manager</text><text class="sub" x="237" y="439">Four domain specialists</text>
+<rect class="node" x="439" y="390" width="322" height="65" rx="8"/><text class="head" x="600" y="416">Academics Manager</text><text class="sub" x="600" y="439">Domain intelligence</text>
+<rect class="node" x="802" y="390" width="322" height="65" rx="8"/><text class="head" x="963" y="416">Career Manager</text><text class="sub" x="963" y="439">Domain intelligence</text>
+<rect x="76" y="478" width="1048" height="53" rx="8" fill="#153b3c" stroke="#477c79"/><text x="600" y="500" font-size="19" font-weight="bold">Governance and execution boundaries</text><text class="sub" x="600" y="520">Proposal → Owner approval → Atomic commit · Audit</text>
+<path class="wire" d="M600 553V575"/>
+<rect class="node" x="48" y="575" width="1104" height="82" rx="10"/><text class="head" x="600" y="607">Shared data infrastructure</text><text class="sub" x="600" y="635">Supabase · PostgreSQL · Authentication · Persistent context · Memory · Provenance</text>
+<rect x="48" y="682" width="1104" height="58" rx="8" fill="#111925" stroke="#78869a" stroke-dasharray="7 5"/><text x="600" y="706" font-size="18" font-weight="bold">PAIOS Nutrition · Experimental native foundation</text><text class="sub" x="600" y="728">Synthetic fixtures and durable outbox · Core integration not implemented</text>
+</g><text x="48" y="774" font-size="13" fill="#91a8c4">Conceptual architecture based on repository evidence · Not a production deployment diagram</text></svg>
